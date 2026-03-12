@@ -1,0 +1,100 @@
+.get-in-touch {
+  background: white;
+  padding: 100px 20px;
+}
+
+.get-in-touch-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.get-in-touch-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.get-in-touch-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #051925;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+
+.get-in-touch-subtitle {
+  font-size: 18px;
+  color: #64748b;
+  font-weight: 400;
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.contact-item {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+  border-radius: 20px;
+  padding: 40px 35px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 2px solid transparent;
+}
+
+.contact-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(5, 25, 37, 0.2);
+  border-color: rgba(5, 25, 37, 0.2);
+}
+
+.contact-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-icon svg {
+  width: 48px;
+  height: 48px;
+  color: #051925;
+}
+
+.contact-label {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+
+.contact-value {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.7;
+  font-weight: 400;
+  margin: 0;
+}
+
+@media (max-width: 968px) {
+  .contact-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .get-in-touch {
+    padding: 60px 20px;
+  }
+
+  .get-in-touch-title {
+    font-size: 32px;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

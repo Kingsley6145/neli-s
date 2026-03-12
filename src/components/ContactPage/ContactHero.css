@@ -1,0 +1,66 @@
+.contact-hero {
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1920&h=800&fit=crop');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  overflow: hidden;
+  padding: 80px 20px;
+}
+
+.contact-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(5, 25, 37, 0.85);
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+  max-width: 1000px;
+  padding: 0;
+  background: none;
+  backdrop-filter: none;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+}
+
+.contact-hero-title {
+  font-size: 64px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+  letter-spacing: -1px;
+}
+
+.contact-hero-subtitle {
+  font-size: 22px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .contact-hero {
+    min-height: 500px;
+    padding: 60px 20px;
+  }
+
+  .contact-hero-title {
+    font-size: 40px;
+  }
+
+  .contact-hero-subtitle {
+    font-size: 18px;
+  }
+}

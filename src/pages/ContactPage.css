@@ -1,0 +1,28 @@
+.contact-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.contact-main-content {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 100px 20px;
+}
+
+.contact-content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+}
+
+@media (max-width: 968px) {
+  .contact-content-wrapper {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .contact-main-content {
+    padding: 60px 20px;
+  }
+}

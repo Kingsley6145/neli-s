@@ -1,0 +1,285 @@
+.admin-chat-panel {
+  position: fixed;
+  bottom: 110px;
+  left: 30px;
+  width: 480px;
+  height: 650px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  z-index: 1002;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  transition: height 0.3s ease;
+}
+
+.admin-chat-panel.minimized {
+  height: auto;
+  min-height: auto;
+}
+
+.admin-chat-panel.minimized .chat-popup-header {
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.chat-back-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.chat-back-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.chat-back-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.chat-logout-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.chat-logout-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.chat-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.admin-login-wrapper {
+  padding: 0;
+  overflow: hidden;
+}
+
+.admin-login-wrapper .admin-login-container {
+  position: relative;
+  bottom: auto;
+  right: auto;
+  width: 100%;
+  border-radius: 0;
+  box-shadow: none;
+  z-index: auto;
+}
+
+.admin-login-wrapper .admin-login-box {
+  padding: 40px;
+}
+
+/* Chat List Styles */
+.admin-chat-list {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.chat-list-header {
+  padding: 20px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8f9fa;
+}
+
+.chat-list-header h3 {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.chat-list-header p {
+  margin: 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.chat-list-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.no-conversations {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.no-conversations-icon {
+  font-size: 48px;
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.no-conversations p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 8px 0;
+}
+
+.no-conversations span {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.chat-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  margin-bottom: 4px;
+}
+
+.chat-list-item:hover {
+  background: #f1f5f9;
+}
+
+.chat-list-item-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #64748b;
+  font-size: 20px;
+}
+
+.chat-list-item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-list-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.chat-list-item-header h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-list-item-time {
+  font-size: 11px;
+  color: #94a3b8;
+  white-space: nowrap;
+  margin-left: 8px;
+}
+
+.chat-list-item-preview {
+  margin: 0 0 4px 0;
+  font-size: 13px;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-list-item-email {
+  margin: 0;
+  font-size: 12px;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-list-item-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #051925;
+  color: white;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Reverse message alignment for admin view */
+.admin-chat-messages .chat-message.user-message {
+  justify-content: flex-start;
+}
+
+.admin-chat-messages .chat-message.agent-message {
+  justify-content: flex-end;
+}
+
+/* Reverse bubble border radius for admin view */
+.admin-chat-messages .user-message .message-bubble {
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 12px;
+}
+
+.admin-chat-messages .agent-message .message-bubble {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 12px;
+}
+
+/* For laptop/desktop screens - admin on left, client on right */
+@media (min-width: 769px) {
+  .admin-chat-panel {
+    left: 30px;
+    right: auto;
+  }
+}
+
+/* For mobile screens - keep admin on right like client */
+@media (max-width: 768px) {
+  .admin-chat-panel {
+    width: calc(100% - 60px);
+    right: 30px;
+    left: auto;
+    bottom: 100px;
+    max-height: calc(100vh - 120px);
+  }
+}

@@ -1,0 +1,114 @@
+.about-team {
+  background: white;
+  padding: 100px 20px;
+}
+
+.about-team-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-team-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.about-team-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #051925;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+
+.about-team-subtitle {
+  font-size: 18px;
+  color: #64748b;
+  font-weight: 400;
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.about-team-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 35px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 2px solid transparent;
+}
+
+.about-team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(5, 25, 37, 0.2);
+  border-color: rgba(5, 25, 37, 0.2);
+}
+
+.about-team-image-wrapper {
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-team-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 8px 24px rgba(5, 25, 37, 0.3);
+  transition: all 0.4s ease;
+}
+
+.about-team-card:hover .about-team-image {
+  transform: scale(1.05);
+  box-shadow: 0 12px 32px rgba(5, 25, 37, 0.4);
+}
+
+.about-team-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.about-team-role {
+  font-size: 18px;
+  color: #051925;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.about-team-description {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+@media (max-width: 968px) {
+  .about-team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-team {
+    padding: 60px 20px;
+  }
+
+  .about-team-title {
+    font-size: 32px;
+  }
+
+  .about-team-grid {
+    grid-template-columns: 1fr;
+  }
+}

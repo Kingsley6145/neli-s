@@ -1,0 +1,45 @@
+.our-story {
+  background: white;
+  padding: 100px 20px;
+}
+
+.our-story-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.our-story-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #051925;
+  margin-bottom: 40px;
+  text-align: center;
+  letter-spacing: -1px;
+}
+
+.our-story-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.our-story-text {
+  font-size: 18px;
+  color: #475569;
+  line-height: 1.9;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .our-story {
+    padding: 60px 20px;
+  }
+
+  .our-story-title {
+    font-size: 32px;
+  }
+
+  .our-story-text {
+    font-size: 16px;
+  }
+}

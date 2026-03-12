@@ -1,0 +1,188 @@
+.core-services {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 100px 20px;
+  position: relative;
+}
+
+.core-services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.core-services-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.core-services-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #051925;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+
+.core-services-subtitle {
+  font-size: 18px;
+  color: #64748b;
+  font-weight: 400;
+}
+
+.core-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.core-service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+.core-service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(5, 25, 37, 0.2);
+  border-color: rgba(5, 25, 37, 0.2);
+}
+
+.service-icon-wrapper {
+  margin-bottom: 24px;
+}
+
+.service-icon {
+  width: 70px;
+  height: 70px;
+  background: rgba(5, 25, 37, 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.service-icon svg {
+  width: 36px;
+  height: 36px;
+}
+
+.service-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.service-card-description {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.service-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #051925;
+  margin-bottom: 24px;
+}
+
+.service-features {
+  margin-bottom: 30px;
+  flex: 1;
+}
+
+.features-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.features-list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.6;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.features-list li:hover {
+  background: #f1f5f9;
+  transform: translateX(4px);
+}
+
+.check-icon {
+  color: #10b981;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.check-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.service-cta-btn {
+  background: #051925;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+  margin-top: auto;
+}
+
+.service-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(5, 25, 37, 0.4);
+}
+
+@media (max-width: 968px) {
+  .core-services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .core-services {
+    padding: 60px 20px;
+  }
+
+  .core-services-title {
+    font-size: 32px;
+  }
+
+  .core-service-card {
+    padding: 30px;
+  }
+}

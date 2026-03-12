@@ -1,0 +1,150 @@
+.team {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 120px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.team::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 10% 20%, rgba(5, 25, 37, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 90% 80%, rgba(5, 25, 37, 0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.team-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.team-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.team-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #051925;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+
+.team-subtitle {
+  font-size: 18px;
+  color: #64748b;
+  font-weight: 400;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.team-card {
+  background: white;
+  border-radius: 24px;
+  padding: 40px 35px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #051925;
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.team-card:hover::before {
+  transform: scaleX(1);
+}
+
+.team-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 50px rgba(5, 25, 37, 0.25);
+  border-color: rgba(5, 25, 37, 0.2);
+}
+
+.team-image {
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.team-member-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 8px 24px rgba(5, 25, 37, 0.3);
+  transition: all 0.4s ease;
+  background: #051925;
+}
+
+.team-card:hover .team-member-image {
+  transform: scale(1.1);
+  box-shadow: 0 12px 32px rgba(5, 25, 37, 0.4);
+  border-color: rgba(5, 25, 37, 0.3);
+}
+
+.team-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.team-title-text {
+  font-size: 18px;
+  color: #051925;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.team-description {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .team {
+    padding: 80px 20px;
+  }
+
+  .team-title {
+    font-size: 36px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .team-member-image {
+    width: 150px;
+    height: 150px;
+  }
+}
